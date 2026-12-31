@@ -1,0 +1,19 @@
+#include<stdio.h>
+int main(){
+int num;
+printf("Enter a number");
+scanf("%d",&num);
+if(num%5==0 && num%11==0){
+printf("Divisible by 5 and 11");
+}
+else if(num%5==0 && num%11!=0){
+printf("Only Divisble by 5");
+}
+else if(num%5!=0 && num%11==0){
+printf("Onle Divisble by 11");
+}
+else{
+printf("Not Divisible by 5 and 11");
+}
+return 0;
+}
