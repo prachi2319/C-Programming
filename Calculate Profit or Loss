@@ -1,0 +1,19 @@
+#include<stdio.h>
+int main(){
+float cp,sp;
+printf("Enter a cost price:");
+scanf("%f",&cp);
+if(cp<=0 || sp<=0){
+printf("invalid price");
+}
+else if(cp>sp){
+printf("Loss = %.2f",cp-sp);
+}
+else if(cp<sp){
+printf("Profit = %.2f",sp-cp);
+}
+else{
+printf(no loss no profit");
+}
+return 0;
+}
